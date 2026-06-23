@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-copod-plugin"
+version = "1.1.0"
+description = "CoPod gateway/plugin integration for Hermes"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "CoPod" }]
+dependencies = [
+  "websockets>=12.0",
+  "aiohttp>=3.9",
+]
+
+[project.entry-points."hermes_agent.plugins"]
+copod = "hermes_copod_plugin"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hermes_copod_plugin*"]

@@ -1,0 +1,22 @@
+name: copod
+version: "1.1.0"
+description: "CoPod integration for Hermes. Adds a CoPod gateway platform plus per-turn CoPod host tools."
+author: "CoPod"
+provides_tools:
+  - lookup_knowledge
+  - evaluate_policy
+  - create_approval
+  - notify_owner
+  - emit_ui
+  - recall_owner_facts
+  - record_owner_fact
+  - find_artifacts
+  - share_artifact
+  - contact_card_share
+  - list_configuration_chapters
+  - get_configuration
+  - propose_owner_observation
+requires_env:
+  - name: COPOD_REGISTRATION_TOKEN
+    description: "Registration token from CoPod dashboard → Settings → Own Agent"
+    secret: true
